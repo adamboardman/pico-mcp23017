@@ -167,6 +167,10 @@ bool Mcp23017::get_output_bit_for_pin(int pin) const {
 	return is_bit_set(output, pin);
 }
 
+uint16_t Mcp23017::get_output() const {
+	return output;
+}
+
 int Mcp23017::flush_output() const {
 	return write_dual_registers(MCP23017_GPIOA, output); //inc MCP23017_GPIOB
 }

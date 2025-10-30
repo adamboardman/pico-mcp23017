@@ -143,6 +143,12 @@ public:
 	bool get_output_bit_for_pin(int pin) const;
 
 	/**
+	 * Get the internal output state
+	 * @return internal state
+	 */
+	uint16_t get_output() const;
+
+	/**
 	 * Flushes the internal output state to the device
 	 * @return PICO_ERROR_NONE or PICO_ERROR_GENERIC
 	 */
